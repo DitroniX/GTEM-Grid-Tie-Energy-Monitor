@@ -3,16 +3,33 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Metering and calibration
+
+| Example or folder | What it provides |
 | --- | --- |
-| [GTEM-1 Test ATM90E26 Basic Calibration](GTEM-1_Test_ATM90E26_Basic_Calibration/) | Arduino sketches. |
-| [GTEM-1 Test ATM90E26 Basic Calibration-Domoticz](GTEM-1_Test_ATM90E26_Basic_Calibration-Domoticz/) | PlatformIO project files and examples. |
-| [GTEM-1 Test Code DCV IN Voltage](GTEM-1_Test_Code_DCV_IN_Voltage/) | Arduino sketches. |
-| [GTEM-1 Test Code NTC Temperature](GTEM-1_Test_Code_NTC_Temperature/) | Arduino sketches. |
-| [GTEM-1 Test Code OLED](GTEM-1_Test_Code_OLED/) | Arduino sketches. |
-| [GTEM-1 Test Code RGB LED](GTEM-1_Test_Code_RGB_LED/) | Arduino sketches. |
-| [GTEM-1 Test Code Wifi](GTEM-1_Test_Code_Wifi/) | Arduino sketches. |
-| [GTEM 1 Test Code I2C Scanner EEPROM](GTEM_1_Test_Code_I2C_Scanner_EEPROM/) | Arduino sketches. |
+| [GTEM-1 Test ATM90E26 Basic Calibration](GTEM-1_Test_ATM90E26_Basic_Calibration/) | Exercise metering calibration against a known reference. |
+| [GTEM-1 Test ATM90E26 Basic Calibration-Domoticz](GTEM-1_Test_ATM90E26_Basic_Calibration-Domoticz/) | Use the metering calibration example with Domoticz. |
+| [GTEM-1 Test Code DCV IN Voltage](GTEM-1_Test_Code_DCV_IN_Voltage/) | Read and report the scaled DC voltage input. |
+
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
+| --- | --- |
+| [GTEM-1 Test Code NTC Temperature](GTEM-1_Test_Code_NTC_Temperature/) | Read and calculate temperature from the NTC input. |
+| [GTEM-1 Test Code RGB LED](GTEM-1_Test_Code_RGB_LED/) | Exercise the addressable RGB LED output. |
+| [GTEM 1 Test Code I2C Scanner EEPROM](GTEM_1_Test_Code_I2C_Scanner_EEPROM/) | Scan the I²C bus and check the EEPROM example for stored data operations. |
+
+### Communications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [GTEM-1 Test Code Wifi](GTEM-1_Test_Code_Wifi/) | Scan for nearby Wi-Fi networks and report them to serial. |
+
+### Display and storage
+
+| Example or folder | What it provides |
+| --- | --- |
+| [GTEM-1 Test Code OLED](GTEM-1_Test_Code_OLED/) | Exercise the OLED display and verify the output shown. |
 <!-- /ditronix-code-index -->
 
 **GTEM ESP32 ATM90E26 Energy Monitoring Energy Monitor**
