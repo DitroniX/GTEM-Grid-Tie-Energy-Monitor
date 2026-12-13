@@ -1,5 +1,7 @@
 **GTEM ESP32 ATM90E26 Energy Monitor SDK**
 
+**PlatformIO environment** · `wemos_d1_mini32` (board `wemos_d1_mini32`). Use this project’s `platformio.ini`. Build with `pio run -e wemos_d1_mini32`, then add `-t upload` to upload.
+
 GTEM-1_Test_ATM90E26_Basic_Calibration-Domoticz (Visual Studio Platform IO)
 
 This code will:
