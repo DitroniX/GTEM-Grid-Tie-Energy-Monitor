@@ -3,7 +3,7 @@
 <!-- ditronix-code-index -->
 ## Example index
 
-Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+\r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\nRead the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
 ### Metering and calibration
 
@@ -103,4 +103,19 @@ Code/
 
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
+
+
+## Firmware tree
+
+```text
+Code/
+├── GTEM_1_Test_Code_I2C_Scanner_EEPROM/
+├── GTEM-1_Test_ATM90E26_Basic_Calibration/
+├── GTEM-1_Test_ATM90E26_Basic_Calibration-Domoticz/
+├── GTEM-1_Test_Code_DCV_IN_Voltage/
+├── GTEM-1_Test_Code_NTC_Temperature/
+├── GTEM-1_Test_Code_OLED/
+├── GTEM-1_Test_Code_RGB_LED/
+├── GTEM-1_Test_Code_Wifi/
+```
 
