@@ -1,5 +1,18 @@
 # GTEM Grid-Tie Energy Monitor datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+A schematic PDF is not currently available for these revisions.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 2212-104 | Not Available | Not Available |
+| 2212-105 | Not Available | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
@@ -35,13 +48,11 @@ Hardware reference files, component documents and design graphics available in t
 - [DitroniX.net Power Energy Monitor Boards SDK Overview](DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.jpg)
 - [GTEM ESP32 ATM90E26 Enery Monitor Connections](GTEM%20ESP32%20ATM90E26%20Enery%20Monitor%20Connections.jpg)
 - [GTEM ESP32 ATM90E26 SDK v1 2212-104 - PCB Bottom](GTEM%20ESP32%20ATM90E26%20SDK%20v1%202212-104%20-%20PCB%20Bottom.png)
-- [GTEM ESP32 ATM90E26 SDK v1 2212-104 - Schematic](GTEM%20ESP32%20ATM90E26%20SDK%20v1%202212-104%20-%20Schematic.png)
 - [GTEM ESP32 ATM90E26 SDK v1 2212-104 AC Power Supply Test](GTEM%20ESP32%20ATM90E26%20SDK%20v1%202212-104%20AC%20Power%20Supply%20Test.jpg)
 - [GTEM ESP32 ATM90E26 SDK v1 2212-104 PCB 3D Bottom](GTEM%20ESP32%20ATM90E26%20SDK%20v1%202212-104%20PCB%203D%20Bottom.png)
 - [GTEM ESP32 ATM90E26 SDK v1 2212-104 PCB 3D Top Angled](GTEM%20ESP32%20ATM90E26%20SDK%20v1%202212-104%20PCB%203D%20Top%20Angled.png)
 - [GTEM ESP32 ATM90E26 SDK v1 2212-104 Under Test](GTEM%20ESP32%20ATM90E26%20SDK%20v1%202212-104%20Under%20Test.jpg)
 - [GTEM ESP32 ATM90E26 SDK v1 2212-105 - PCB Components](GTEM%20ESP32%20ATM90E26%20SDK%20v1%202212-105%20-%20PCB%20Components.png)
-- [GTEM ESP32 ATM90E26 SDK v1 2212-105 - Schematic](GTEM%20ESP32%20ATM90E26%20SDK%20v1%202212-105%20-%20Schematic.png)
 - [GTEM ESP32 ATM90E26 v1 2212-104 - Enclosure](GTEM%20ESP32%20ATM90E26%20v1%202212-104%20-%20Enclosure.jpg)
 - [GTEM ESP32 ATM90E26 v1 2212-104 - PCB Kit Angled](GTEM%20ESP32%20ATM90E26%20v1%202212-104%20-%20PCB%20Kit%20Angled.jpg)
 - [GTEM ESP32 ATM90E26 v1 2212-104 - PCB Kit](GTEM%20ESP32%20ATM90E26%20v1%202212-104%20-%20PCB%20Kit.jpg)
@@ -68,9 +79,6 @@ Hardware reference files, component documents and design graphics available in t
 ------------
 
 This folder contains applicable datasheets and GTEM design information.
-
-
-
 
 Further information can be found:
 
