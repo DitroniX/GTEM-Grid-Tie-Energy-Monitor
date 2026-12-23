@@ -12,7 +12,7 @@ Use this folder to explore the code and firmware for **GTEM Grid-Tie Energy Moni
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/gtem/) · [GitHub Wiki](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/gtem/) · [GitHub Wiki](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Metering and calibration
