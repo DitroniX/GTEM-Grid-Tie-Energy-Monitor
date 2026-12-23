@@ -1,5 +1,26 @@
-## GTEM ESP32 ATM90E26 Energy Monitor SDK
+# GTEM ESP32 ATM90E26 Energy Monitor SDK
 
+<!-- ditronix-project-overview -->
+GTEM is the original ESP32 and ATM90E26 energy-monitoring project, retained alongside links to its newer alternatives.
+<!-- /ditronix-project-overview -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/gtem/) · [Code docs](https://docs.ditronix.net/code/GTEM-Grid-Tie-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Generation | Superseded board; current alternatives are listed below. |
+| Controller and meter | ESP32-WROOM and ATM90E26. |
+| Sensing | Current-clamp input and isolated low-voltage AC reference. |
+| Peripherals | EEPROM, OLED connection, opto input and user GPIO. |
+| Resources | Original setup information and firmware examples. |
+<!-- /ditronix-project-at-a-glance -->
 
 ### NOTE: This version has now been superseded by:
 
@@ -20,11 +41,7 @@ This repository retains documentation and firmware for the original GTEM board.
 
 -----------
 
-<!-- ditronix-guide-links -->
-## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/gtem/) · [Code docs](https://docs.ditronix.net/code/GTEM-Grid-Tie-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/discussions)
-<!-- /ditronix-guide-links -->
 
 GTEM Overview
 ![Display-Type-B](https://github.com/DitroniX/GTEM-Grid-Tie-Energy-Monitor/blob/main/Datasheets%20and%20Information/GTEM%20Power%20Energy%20Monitor%20Board%20Overview.jpg?raw=true)
